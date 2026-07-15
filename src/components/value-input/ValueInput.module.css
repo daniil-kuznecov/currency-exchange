@@ -1,0 +1,29 @@
+@font-face {
+  font-family: 'Jersey';
+  src: url('/public/jersey/Jersey25-Regular.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+}
+
+.input {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+  font-family: 'Jersey', 'sans-serif';
+  padding: 6px 12px 5px 12px;
+  width: 100%;
+  box-sizing: border-box;
+  color: rgb(58, 58, 58);
+}
+
+.input:focus {
+  outline: none;
+  border-color: #949494;
+}
+
+.input[type="number"]::-webkit-inner-spin-button,
+.input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

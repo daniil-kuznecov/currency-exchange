@@ -32,15 +32,22 @@
 .app {
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  gap: 30px;
+  align-items: stretch;
+  gap: 50px;
 }
 
-.leftContent,
 .rightContent {
   display: flex;
   flex-direction: column;
   gap: 30px;
+  justify-content: center;
+}
+
+.leftContent {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  justify-content: center;
 }
 
 .sign {

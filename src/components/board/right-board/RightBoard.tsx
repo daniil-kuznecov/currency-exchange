@@ -1,6 +1,7 @@
 import styles from './RightBoard.module.css'
 
-import DropDownInput from '../../../components/input/DropDownInput'
+import DropDownInput from '../../drop-down-input/DropDownInput'
+import ValueInput from '../../value-input/ValueInput'
 
 function RightBoard() {
   return(
@@ -15,7 +16,7 @@ function RightBoard() {
             </div>
             <div class={styles.rightContent}>
               <DropDownInput />
-              <input class={styles.input} type="number" placeholder='Инпут число'/>
+              <ValueInput />
               <DropDownInput />
             </div>
           </div>
