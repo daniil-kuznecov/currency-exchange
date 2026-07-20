@@ -2,8 +2,20 @@ import styles from './RightBoard.module.css'
 
 import DropDownInput from '../../drop-down-input/DropDownInput'
 import ValueInput from '../../value-input/ValueInput'
+import { useState } from 'react'
+
+import { otladka } from '../../../store/curr-rates/Rates'
 
 function RightBoard() {
+
+  const [fromCurrency, setFromCurrency] = useState('usd')
+  const [toCurrency, setToCurrency] = useState('eur')
+  const [amount, setAmount] = useState<number>()
+
+  const handleChange = () => {
+    otladka(fromCurrency, toCurrency, amount)
+  }
+
   return(
     <div className={styles.mainContainer}>
         <p className={styles.name}>Currency calculator</p>
@@ -15,12 +27,26 @@ function RightBoard() {
               <p className={styles.sign}>Preferred currency</p>
             </div>
             <div className={styles.rightContent}>
-              <DropDownInput />
-              <ValueInput />
-              <DropDownInput />
+              <DropDownInput 
+                value={fromCurrency} 
+                onChange={setFromCurrency} 
+              />
+              <ValueInput
+                value={amount}
+                onChange={setAmount}
+              />
+              <DropDownInput 
+                value={toCurrency} 
+                onChange={setToCurrency} 
+              />
             </div>
           </div>
-        <button className={styles.button}>Exchange</button>
+        <button
+          className={styles.button}
+          onClick={handleChange}
+        >
+          Exchange
+        </button>
       </div>
     </div>
   )

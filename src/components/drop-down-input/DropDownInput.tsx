@@ -1,8 +1,13 @@
 import styles from '../drop-down-input/DropDownInput.module.css'
 
-function DropDownInput() {
+function DropDownInput({value, onChange}) {
+
   return (
-      <select className={styles.mainContainer}>
+      <select
+        className={styles.mainContainer}
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+      >
         <option value="usd">🇺🇸 USD</option>
         <option value="eur">🇪🇺 EUR</option>
         <option value="rub">🇷🇺 RUB</option>

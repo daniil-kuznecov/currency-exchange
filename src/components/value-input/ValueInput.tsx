@@ -1,11 +1,18 @@
 import styles from '../value-input/ValueInput.module.css'
 
-function ValueInput() {
+interface ValueInputProps {
+  value: number | undefined
+  onChange: (value: number) => void
+}
+
+function ValueInput({ value, onChange }: ValueInputProps) {
   return(
     <input 
-      type="number" 
-      placeholder="0" 
-      class={styles.input}
+      type="text"
+      className={styles.input}
+      placeholder="0"
+      value={value || ''}
+      onChange={(e) => onChange(Number(e.target.value))}
     />
   )
 }

@@ -1,14 +1,14 @@
 export type CurrencyRates = {
-  USD: number
-  EUR: number
-  RUB: number
-  KZT: number
-  GBP: number
-  CNY: number
-  JPY: number
-  CHF: number
-  CAD: number
-  AUD: number
-  UAH: number
-  TRY: number
+  usd: number
+  eur: number
+  rub: number
+  kzt: number
+  gbp: number
+  cny: number
+  jpy: number
+  chf: number
+  cad: number
+  aud: number
+  uah: number
+  try: number
 }
