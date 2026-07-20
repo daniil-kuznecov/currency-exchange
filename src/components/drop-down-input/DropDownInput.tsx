@@ -1,4 +1,4 @@
-import styles from './DropDownInput.module.css'
+import styles from '../drop-down-input/DropDownInput.module.css'
 
 function DropDownInput() {
   return (
