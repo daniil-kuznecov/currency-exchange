@@ -4,22 +4,22 @@ import DropDownInput from '../../../components/input/DropDownInput'
 
 function RightBoard() {
   return(
-    <div class={styles.mainContainer}>
-        <p class={styles.name}>Currency calculator</p>
-        <div class={styles.contentContainer}>
-          <div class={styles.app}>
-            <div class={styles.leftContent}>
-              <p class={styles.sign}>Current currency</p>
-              <p class={styles.sign}>Count</p>
-              <p class={styles.sign}>Preferred currency</p>
+    <div className={styles.mainContainer}>
+        <p className={styles.name}>Currency calculator</p>
+        <div className={styles.contentContainer}>
+          <div className={styles.app}>
+            <div className={styles.leftContent}>
+              <p className={styles.sign}>Current currency</p>
+              <p className={styles.sign}>Count</p>
+              <p className={styles.sign}>Preferred currency</p>
             </div>
-            <div class={styles.rightContent}>
-              <DropDownInput />
-              <input class={styles.input} type="number" placeholder='Инпут число'/>
-              <DropDownInput />
+            <div className={styles.rightContent}>
+              <input className={styles.input} type="text" placeholder='Выпадашка'/>
+              <input className={styles.input} type="number" placeholder='Инпут число'/>
+              <input className={styles.input} type="text" placeholder='Выпадашка'/>
             </div>
           </div>
-        <button class={styles.button}>Exchange</button>
+        <button className={styles.button}>Exchange</button>
       </div>
     </div>
   )
