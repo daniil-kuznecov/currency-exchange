@@ -1,5 +1,7 @@
 import styles from './RightBoard.module.css'
 
+import DropDownInput from '../../../components/input/DropDownInput'
+
 function RightBoard() {
   return(
     <div className={styles.mainContainer}>
